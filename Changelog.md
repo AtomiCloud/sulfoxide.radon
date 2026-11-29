@@ -1,3 +1,10 @@
+## [1.14.0](https://github.com/AtomiCloud/sulfoxide.radon/compare/v1.13.0...v1.14.0) (2026-11-29)
+
+
+### 🚀 New Features
+
+* pichu carbon 1.35.0 (zinc 1.50.0 freeze bridge) ([da090f5](https://github.com/AtomiCloud/sulfoxide.radon/commit/da090f562c3a8f3314a51debaa5a99dd32a7f85d))
+
 ## [1.13.0](https://github.com/AtomiCloud/sulfoxide.radon/compare/v1.12.0...v1.13.0) (2026-11-27)
 
 
