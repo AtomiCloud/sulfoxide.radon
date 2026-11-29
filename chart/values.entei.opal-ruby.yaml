@@ -42,5 +42,5 @@ apps:
       chart: alcohol-carbon
       landscapes:
         pichu: v1.35.0
-        pikachu: v1.34.0
-        raichu: v1.34.0
+        pikachu: v1.35.0
+        raichu: v1.35.0
