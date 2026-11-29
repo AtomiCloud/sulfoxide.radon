@@ -41,6 +41,6 @@ apps:
       repoURL: ghcr.io/atomicloud/alcohol.carbon
       chart: alcohol-carbon
       landscapes:
-        pichu: v1.35.0
+        pichu: v1.36.0
         pikachu: v1.35.0
         raichu: v1.35.0
