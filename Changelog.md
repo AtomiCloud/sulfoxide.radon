@@ -1,3 +1,10 @@
+## [1.16.0](https://github.com/AtomiCloud/sulfoxide.radon/compare/v1.15.0...v1.16.0) (2026-11-29)
+
+
+### 🚀 New Features
+
+* pichu carbon 1.36.0 (activate freeze policy starter-weekly-v1) ([febf992](https://github.com/AtomiCloud/sulfoxide.radon/commit/febf9921b8325bef62a3009b3c73f780a2efdc0e))
+
 ## [1.15.0](https://github.com/AtomiCloud/sulfoxide.radon/compare/v1.14.0...v1.15.0) (2026-11-29)
 
 
