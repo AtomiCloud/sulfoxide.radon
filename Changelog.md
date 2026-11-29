@@ -1,3 +1,10 @@
+## [1.15.0](https://github.com/AtomiCloud/sulfoxide.radon/compare/v1.14.0...v1.15.0) (2026-11-29)
+
+
+### 🚀 New Features
+
+* pikachu and raichu carbon 1.35.0 (zinc 1.50.0 freeze bridge) ([48326cf](https://github.com/AtomiCloud/sulfoxide.radon/commit/48326cfa3a0222406913baf419e25480cac823f4))
+
 ## [1.14.0](https://github.com/AtomiCloud/sulfoxide.radon/compare/v1.13.0...v1.14.0) (2026-11-29)
 
 
