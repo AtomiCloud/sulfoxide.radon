@@ -1,3 +1,12 @@
+## [1.17.0](https://github.com/AtomiCloud/sulfoxide.radon/compare/v1.16.0...v1.17.0) (2026-11-29)
+
+
+### 🚀 New Features
+
+* pichu carbon 1.37.0 (circle today and perfect week API) ([8596fc1](https://github.com/AtomiCloud/sulfoxide.radon/commit/8596fc1435c2ea7d0b016fc0d206f7bafd033228))
+* pikachu carbon 1.36.0 (activate freeze policy starter-weekly-v1) ([fc156b8](https://github.com/AtomiCloud/sulfoxide.radon/commit/fc156b84f2626c2b5b0beea1af88e0a02c9f6fea))
+* raichu carbon 1.36.0 (activate freeze policy starter-weekly-v1) ([d5d26aa](https://github.com/AtomiCloud/sulfoxide.radon/commit/d5d26aadf3571e8982cf1da1e436be18a82800bc))
+
 ## [1.16.0](https://github.com/AtomiCloud/sulfoxide.radon/compare/v1.15.0...v1.16.0) (2026-11-29)
 
 
