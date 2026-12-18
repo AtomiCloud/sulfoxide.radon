@@ -1,3 +1,10 @@
+## [1.20.0](https://github.com/AtomiCloud/sulfoxide.radon/compare/v1.19.0...v1.20.0) (2026-12-18)
+
+
+### 🚀 New Features
+
+* turn on nitroso zinc wallet pieces on pikachu (staging only) ([#135](https://github.com/AtomiCloud/sulfoxide.radon/issues/135)) ([28f5ea5](https://github.com/AtomiCloud/sulfoxide.radon/commit/28f5ea5891ca4c781ae31fbc830b6c5fef39280b))
+
 ## [1.19.0](https://github.com/AtomiCloud/sulfoxide.radon/compare/v1.18.0...v1.19.0) (2026-12-01)
 
 
