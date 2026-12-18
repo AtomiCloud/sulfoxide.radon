@@ -1,4 +1,11 @@
 api:
+  # PROD: the wallet-pieces withdrawal flow stays OFF (zinc default is off;
+  # explicit here so a chart/base default change can't turn it on). Turning it
+  # on in prod needs the cut-over runbook, and makes rollback below the
+  # release that enabled it unsafe.
+  appSettings:
+    App:
+      WalletPiecesEnabled: false
   autoscaling:
     # Was 30 (chart default), then 10. The HPA sat pinned at 30 from
     # 2026-08-18 while running at ~14% CPU / ~25% memory of requests,
