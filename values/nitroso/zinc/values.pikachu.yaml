@@ -8,4 +8,4 @@ api:
   # zinc reads the flag once at startup and the settings file is a subPath
   # mount, so bump this whenever the flag changes to roll the pods
   podAnnotations:
-    atomi.cloud/wallet-pieces: "on"
+    atomi.cloud/wallet-pieces: 'on'
