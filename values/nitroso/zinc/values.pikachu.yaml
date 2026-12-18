@@ -1,0 +1,11 @@
+# STAGING ONLY: the wallet-pieces withdrawal flow ("deposit boxes"). Prod
+# (raichu) stays off. Needs zinc >= 1.85.0 and argon with the pieces UI.
+# Order on a fresh env: methods backfill (flag off) -> this -> lots backfill.
+api:
+  appSettings:
+    App:
+      WalletPiecesEnabled: true
+  # zinc reads the flag once at startup and the settings file is a subPath
+  # mount, so bump this whenever the flag changes to roll the pods
+  podAnnotations:
+    atomi.cloud/wallet-pieces: 'on'
