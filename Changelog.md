@@ -3,6 +3,19 @@
 
 ### 🚀 New Features
 
+* deploy nitroso zinc ~1.86.0 to pikachu (fair-share withdrawal fee) ([#136](https://github.com/AtomiCloud/sulfoxide.radon/issues/136)) ([94e4221](https://github.com/AtomiCloud/sulfoxide.radon/commit/94e42217184b97fddc068c94b7c76bf50997a29e))
+* turn on nitroso zinc wallet pieces on pikachu (staging only) ([#135](https://github.com/AtomiCloud/sulfoxide.radon/issues/135)) ([28f5ea5](https://github.com/AtomiCloud/sulfoxide.radon/commit/28f5ea5891ca4c781ae31fbc830b6c5fef39280b))
+
+
+### 🐛 Bug Fixes
+
+* pin nitroso zinc on pichu to ~1.86.0 (shares the staging DB with pikachu) ([#137](https://github.com/AtomiCloud/sulfoxide.radon/issues/137)) ([437e21f](https://github.com/AtomiCloud/sulfoxide.radon/commit/437e21fe24013c83202e9d3bef69cfbcaea0f7cd))
+
+## [1.20.0](https://github.com/AtomiCloud/sulfoxide.radon/compare/v1.19.0...v1.20.0) (2026-12-18)
+
+
+### 🚀 New Features
+
 * turn on nitroso zinc wallet pieces on pikachu (staging only) ([#135](https://github.com/AtomiCloud/sulfoxide.radon/issues/135)) ([28f5ea5](https://github.com/AtomiCloud/sulfoxide.radon/commit/28f5ea5891ca4c781ae31fbc830b6c5fef39280b))
 
 ## [1.19.0](https://github.com/AtomiCloud/sulfoxide.radon/compare/v1.18.0...v1.19.0) (2026-12-01)
