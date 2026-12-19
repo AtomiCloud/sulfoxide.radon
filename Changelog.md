@@ -1,3 +1,10 @@
+## [1.21.1](https://github.com/AtomiCloud/sulfoxide.radon/compare/v1.21.0...v1.21.1) (2026-12-19)
+
+
+### 🐛 Bug Fixes
+
+* skip the zinc migration Job on pichu (shares the staging DB with pikachu) ([#141](https://github.com/AtomiCloud/sulfoxide.radon/issues/141)) ([f82cac3](https://github.com/AtomiCloud/sulfoxide.radon/commit/f82cac325d9e22a5c23b561c916ec1a4a7bddb59))
+
 ## [1.21.0](https://github.com/AtomiCloud/sulfoxide.radon/compare/v1.20.0...v1.21.0) (2026-12-19)
 
 
