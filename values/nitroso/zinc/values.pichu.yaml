@@ -5,3 +5,12 @@
 # (its schema would not be migrated); move both together, or pikachu first.
 migration:
   enabled: false
+# pichu talks to the Airwallex DEMO API (settings.pichu.yaml) but shares
+# pikachu's database, so its automatic reconcile worker can only fail (401)
+# on pikachu's real payments, and it steals the single-runner cycle and pushes
+# their backoff. Only pikachu (live Airwallex) runs it.
+api:
+  appSettings:
+    App:
+      AutoReconcile:
+        Enabled: false
