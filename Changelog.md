@@ -1,3 +1,10 @@
+## [1.23.1](https://github.com/AtomiCloud/sulfoxide.radon/compare/v1.23.0...v1.23.1) (2026-12-19)
+
+
+### 🐛 Bug Fixes
+
+* pichu alcohol carbon v1.41.1 (zinc 1.57.1) ([3b3ac7c](https://github.com/AtomiCloud/sulfoxide.radon/commit/3b3ac7ca50e43e653e869b508e1c9045531e60f8))
+
 ## [1.23.0](https://github.com/AtomiCloud/sulfoxide.radon/compare/v1.22.0...v1.23.0) (2026-12-19)
 
 
