@@ -1,0 +1,7 @@
+# STAGING: pichu and pikachu share ONE database (zinc-main). Only pikachu runs
+# the zinc migration Job; two Jobs on the same DB race ("column already
+# exists" on the loser, seen 2026-12-19 rolling 1.89.0).
+# Rule that follows: never pin pichu to a zinc version AHEAD of pikachu
+# (its schema would not be migrated); move both together, or pikachu first.
+migration:
+  enabled: false
