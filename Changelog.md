@@ -1,3 +1,10 @@
+## [1.21.0](https://github.com/AtomiCloud/sulfoxide.radon/compare/v1.20.0...v1.21.0) (2026-12-19)
+
+
+### 🚀 New Features
+
+* deploy nitroso zinc ~1.87.0 to pichu + pikachu (abuse-review fixes) ([#139](https://github.com/AtomiCloud/sulfoxide.radon/issues/139)) ([e98a94c](https://github.com/AtomiCloud/sulfoxide.radon/commit/e98a94cba74add3d623f209704ebb4fed069286a))
+
 ## [1.20.0](https://github.com/AtomiCloud/sulfoxide.radon/compare/v1.19.0...v1.20.0) (2026-12-18)
 
 
