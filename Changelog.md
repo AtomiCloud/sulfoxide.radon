@@ -1,3 +1,10 @@
+## [1.25.0](https://github.com/AtomiCloud/sulfoxide.radon/compare/v1.24.0...v1.25.0) (2026-12-20)
+
+
+### 🚀 New Features
+
+* pichu alcohol carbon v1.43.0 (zinc 1.58.0, Sign in with Apple token revoke) ([b70f5a8](https://github.com/AtomiCloud/sulfoxide.radon/commit/b70f5a877150cce33c38352b577635de13e6d14b))
+
 ## [1.24.0](https://github.com/AtomiCloud/sulfoxide.radon/compare/v1.23.1...v1.24.0) (2026-12-20)
 
 
