@@ -5,7 +5,14 @@ api:
   appSettings:
     App:
       WalletPiecesEnabled: true
-  # zinc reads the flag once at startup and the settings file is a subPath
-  # mount, so bump this whenever the flag changes to roll the pods
+    # STAGING ONLY: smallest top-up S$1 (zinc default 5.00, prod/raichu keeps
+    # it) so owner tests on the live Airwallex account cost cents. Needs zinc
+    # with Payment:MinDepositAmount (older zinc ignores the key). Keep it >=
+    # Airwallex's own minimum.
+    Payment:
+      MinDepositAmount: 1.00
+  # zinc reads the settings once at startup and the settings file is a subPath
+  # mount, so bump these whenever a value changes to roll the pods
   podAnnotations:
     atomi.cloud/wallet-pieces: 'on'
+    atomi.cloud/min-deposit: '1.00'
