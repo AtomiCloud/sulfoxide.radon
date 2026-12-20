@@ -14,12 +14,16 @@ api:
     App:
       AutoReconcile:
         Enabled: false
-    # STAGING ONLY: smallest top-up S$1 (zinc default 5.00, prod/raichu keeps
-    # it) so owner tests cost cents. Needs zinc with Payment:MinDepositAmount
-    # (older zinc ignores the key). Keep it >= Airwallex's own minimum.
+    # STAGING ONLY: PayNow from S$1, cards (including Google/Apple Pay) from S$5.
+    # Needs the zinc per-method limits release + the argon HPP method filter.
+    # MinDepositAmount remains the hard API minimum; method filtering is in
+    # the browser only. Prod/raichu stays at the S$5 defaults for both methods.
     Payment:
       MinDepositAmount: 1.00
+      MinDepositAmountCard: 5.00
+      MinDepositAmountPayNow: 1.00
   # the settings file is a subPath mount: bump this when MinDepositAmount
   # changes so the pods roll and read it
   podAnnotations:
     atomi.cloud/min-deposit: '1.00'
+    atomi.cloud/min-deposit-methods: 'card-5.00-paynow-1.00'
