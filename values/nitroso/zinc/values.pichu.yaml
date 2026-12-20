@@ -14,3 +14,12 @@ api:
     App:
       AutoReconcile:
         Enabled: false
+    # STAGING ONLY: smallest top-up S$1 (zinc default 5.00, prod/raichu keeps
+    # it) so owner tests cost cents. Needs zinc with Payment:MinDepositAmount
+    # (older zinc ignores the key). Keep it >= Airwallex's own minimum.
+    Payment:
+      MinDepositAmount: 1.00
+  # the settings file is a subPath mount: bump this when MinDepositAmount
+  # changes so the pods roll and read it
+  podAnnotations:
+    atomi.cloud/min-deposit: '1.00'
