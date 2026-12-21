@@ -1,3 +1,10 @@
+## [1.28.0](https://github.com/AtomiCloud/sulfoxide.radon/compare/v1.27.0...v1.28.0) (2026-12-21)
+
+
+### 🚀 New Features
+
+* pichu carbon 1.45.0 (zinc 1.60.0, friend quests phase 1) ([c55e6b9](https://github.com/AtomiCloud/sulfoxide.radon/commit/c55e6b9315fb5012a48911d9182c33b4fb127fc7))
+
 ## [1.27.0](https://github.com/AtomiCloud/sulfoxide.radon/compare/v1.26.0...v1.27.0) (2026-12-21)
 
 
