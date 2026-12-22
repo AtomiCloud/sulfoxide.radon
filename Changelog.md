@@ -1,3 +1,10 @@
+## [1.29.1](https://github.com/AtomiCloud/sulfoxide.radon/compare/v1.29.0...v1.29.1) (2026-12-22)
+
+
+### 🐛 Bug Fixes
+
+* **nitroso:** prod zinc 1.106.1, version bump only (twins replay fix) ([634ba03](https://github.com/AtomiCloud/sulfoxide.radon/commit/634ba03ab37c042f700c44a32aead2eecdfa70e4)), closes [#137](https://github.com/AtomiCloud/sulfoxide.radon/issues/137) [#169](https://github.com/AtomiCloud/sulfoxide.radon/issues/169)
+
 ## [1.29.0](https://github.com/AtomiCloud/sulfoxide.radon/compare/v1.28.1...v1.29.0) (2026-12-22)
 
 
