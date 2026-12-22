@@ -1,3 +1,10 @@
+## [1.29.5](https://github.com/AtomiCloud/sulfoxide.radon/compare/v1.29.4...v1.29.5) (2026-12-22)
+
+
+### 🐛 Bug Fixes
+
+* **nitroso:** prod zinc 1.107.0, version bump only (admin legs view, remake, card-only pool, proof pass) ([ec788e4](https://github.com/AtomiCloud/sulfoxide.radon/commit/ec788e491d54e528f28269ca5c503408c0e5a498))
+
 ## [1.29.4](https://github.com/AtomiCloud/sulfoxide.radon/compare/v1.29.3...v1.29.4) (2026-12-22)
 
 
