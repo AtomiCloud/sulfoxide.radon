@@ -1,3 +1,10 @@
+## [1.29.3](https://github.com/AtomiCloud/sulfoxide.radon/compare/v1.29.2...v1.29.3) (2026-12-22)
+
+
+### 🐛 Bug Fixes
+
+* pichu carbon 1.45.3 (roll logto back to fork build 1.46.0) ([02674b5](https://github.com/AtomiCloud/sulfoxide.radon/commit/02674b576006177c3fb2845c4d74755fba7889e3))
+
 ## [1.29.2](https://github.com/AtomiCloud/sulfoxide.radon/compare/v1.29.1...v1.29.2) (2026-12-22)
 
 
