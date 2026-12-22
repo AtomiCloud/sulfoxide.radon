@@ -1,3 +1,10 @@
+## [1.29.4](https://github.com/AtomiCloud/sulfoxide.radon/compare/v1.29.3...v1.29.4) (2026-12-22)
+
+
+### 🐛 Bug Fixes
+
+* **nitroso:** staging zinc ~1.107.0 (admin legs view, remake, card-only pool, proof pass) ([ca1ea81](https://github.com/AtomiCloud/sulfoxide.radon/commit/ca1ea8186ca2c567a37231c57d71b125b9bdeb63))
+
 ## [1.29.3](https://github.com/AtomiCloud/sulfoxide.radon/compare/v1.29.2...v1.29.3) (2026-12-22)
 
 
