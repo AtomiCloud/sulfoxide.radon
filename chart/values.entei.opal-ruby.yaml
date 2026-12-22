@@ -11,8 +11,8 @@ apps:
       repoURL: ghcr.io/atomicloud/nitroso.zinc
       chart: root-chart
       landscapes:
-        pichu: ~1.105.2
-        pikachu: ~1.105.2
+        pichu: ~1.106.0
+        pikachu: ~1.106.0
         raichu: 1.104.0
     tin:
       repoURL: ghcr.io/atomicloud/nitroso.tin
