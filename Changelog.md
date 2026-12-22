@@ -1,3 +1,10 @@
+## [1.29.0](https://github.com/AtomiCloud/sulfoxide.radon/compare/v1.28.1...v1.29.0) (2026-12-22)
+
+
+### 🚀 New Features
+
+* **nitroso:** prod zinc 1.106.0 with the wallet-pieces engine ON (Night 2) ([7a8b9e5](https://github.com/AtomiCloud/sulfoxide.radon/commit/7a8b9e52704cfca0931d426c64f1f3005bdf2c96))
+
 ## [1.28.1](https://github.com/AtomiCloud/sulfoxide.radon/compare/v1.28.0...v1.28.1) (2026-12-21)
 
 
