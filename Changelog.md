@@ -1,3 +1,10 @@
+## [1.29.8](https://github.com/AtomiCloud/sulfoxide.radon/compare/v1.29.7...v1.29.8) (2026-12-22)
+
+
+### 🐛 Bug Fixes
+
+* **nitroso:** prod zinc 1.107.1, version bump only (classic PayNow fraud guard) ([66dbe5f](https://github.com/AtomiCloud/sulfoxide.radon/commit/66dbe5fd02a3ca4f9da61d59209ebbcff5d6b7f9))
+
 ## [1.29.7](https://github.com/AtomiCloud/sulfoxide.radon/compare/v1.29.6...v1.29.7) (2026-12-22)
 
 
