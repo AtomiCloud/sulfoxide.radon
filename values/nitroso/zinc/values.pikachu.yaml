@@ -5,9 +5,6 @@ api:
   appSettings:
     App:
       WalletPiecesEnabled: true
-      # STAGING ONLY, temporary for the pay-by-hand staging check (zinc #150, 1.111.0). Prod stays off.
-      PayByHand:
-        Enabled: true
     # STAGING ONLY: PayNow from S$1, cards (including Google/Apple Pay) from S$5.
     # Needs the zinc per-method limits release + the argon HPP method filter.
     # MinDepositAmount remains the hard API minimum; method filtering is in
@@ -20,6 +17,6 @@ api:
   # mount, so bump these whenever a value changes to roll the pods
   podAnnotations:
     atomi.cloud/wallet-pieces: 'on'
-    atomi.cloud/pay-by-hand: 'on'
+    atomi.cloud/pay-by-hand: 'off'
     atomi.cloud/min-deposit: '1.00'
     atomi.cloud/min-deposit-methods: 'card-5.00-paynow-1.00'
