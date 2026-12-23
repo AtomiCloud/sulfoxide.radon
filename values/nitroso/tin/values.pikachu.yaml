@@ -4,6 +4,7 @@
 # perform a KTMB login (fresh login on cache-miss / session-death recovery)
 # is pinned to ernest here. Password comes from Infisical ATOMI_ENRICHER__PASSWORD.
 enricher:
+  replicaCount: 0 # PAUSED for the KTMB staging tests (same KTMB login). RESTORE: delete this line.
   appSettings:
     enricher:
       email: ernest@bunnybooker.com
@@ -20,14 +21,17 @@ cdc:
     enricher:
       email: ernest@bunnybooker.com
 recoverer:
+  replicaCount: 0 # PAUSED for the KTMB staging tests (same KTMB login). RESTORE: delete this line.
   appSettings:
     enricher:
       email: ernest@bunnybooker.com
 terminator:
+  replicaCount: 0 # PAUSED for the KTMB staging tests (same KTMB login). RESTORE: delete this line.
   appSettings:
     enricher:
       email: ernest@bunnybooker.com
 withdrawer:
+  replicaCount: 0 # PAUSED for the KTMB staging tests (same KTMB login). RESTORE: delete this line.
   appSettings:
     enricher:
       email: ernest@bunnybooker.com
