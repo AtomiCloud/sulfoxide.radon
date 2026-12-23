@@ -8,9 +8,11 @@ jobs:
     name: Pre-commit Check
     runs-on: ubuntu-22.04
     steps:
-      - uses: AtomiCloud/actions.setup-nix@v1.2.1
+      - uses: AtomiCloud/actions.setup-nix@v4
         with:
           namespacelabs: 'false'
+          fetch-depth: '1'
+          github-slug: 'false'
       - name: Run pre-commit
         run: nix develop .#ci -c ./scripts/ci/pre-commit.sh
 
@@ -21,9 +23,11 @@ jobs:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-22.04
     steps:
-      - uses: AtomiCloud/actions.setup-nix@v1.2.1
+      - uses: AtomiCloud/actions.setup-nix@v4
         with:
           namespacelabs: 'false'
+          fetch-depth: '1'
+          github-slug: 'false'
       - uses: AtomiCloud/actions.cache-npm@v1.0.1
         with:
           namespacelabs: 'false'
