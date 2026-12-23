@@ -8,6 +8,10 @@ api:
       # Pay by hand (zinc #150/#154/#156 + argon #468/#475/#486): staging ON after the final review = SHIP.
       PayByHand:
         Enabled: true
+      # KTMB wallet-empty email (zinc #163 + tin #62): the ONE account mailed (the owner's own staging account, by
+      # user id; no address in git). Needs zinc >= 1.115.0.
+      KtmbWalletAlert:
+        OwnerUserId: U2bg6k5Ekvmi7Hsqvlic6uRr4r8i
     # STAGING ONLY: PayNow from S$1, cards (including Google/Apple Pay) from S$5.
     # Needs the zinc per-method limits release + the argon HPP method filter.
     # MinDepositAmount remains the hard API minimum; method filtering is in
@@ -21,5 +25,6 @@ api:
   podAnnotations:
     atomi.cloud/wallet-pieces: 'on'
     atomi.cloud/pay-by-hand: 'on'
+    atomi.cloud/ktmb-wallet-alert: owner
     atomi.cloud/min-deposit: '1.00'
     atomi.cloud/min-deposit-methods: 'card-5.00-paynow-1.00'
