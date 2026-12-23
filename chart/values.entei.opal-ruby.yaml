@@ -13,7 +13,7 @@ apps:
       landscapes:
         pichu: ~1.112.1
         pikachu: ~1.112.1
-        raichu: 1.110.1
+        raichu: 1.112.1
     tin:
       repoURL: ghcr.io/atomicloud/nitroso.tin
       chart: root-chart
