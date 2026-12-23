@@ -48,8 +48,10 @@ withdrawer:
 # The spawner does the prober's session RecoverSession/Ensure LOGIN, so it MUST
 # be ernest — otherwise on session-death it re-logins as the chart-default prod
 # account and hammers it with wrong-password attempts.
+# PAUSED for the owner-approved KTMB staging tests (balance/limit/burst/lastseat on the staging account):
+# the prober reserves on the same KTMB login and a new login ends its session. RESTORE: enabled true.
 spawner:
-  enabled: true
+  enabled: false
   resources:
     requests:
       cpu: '1'
