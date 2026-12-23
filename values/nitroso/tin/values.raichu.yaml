@@ -9,6 +9,10 @@ poller:
 enricher:
   replicaCount: 1
 reserver:
+  # The cluster autoscaler must not evict these on a node scale-down (tin has no SIGTERM handler: an eviction
+  # mid-burst or mid-payment can lose a hold or a payment answer). Seen 2026-12-23 3:23 PM PST: reserver-6 evicted.
+  podAnnotations:
+    cluster-autoscaler.kubernetes.io/safe-to-evict: "false"
   # Reserver A/B arm 1 (owner OK needed for prod): CPU limit = whole node (requests unchanged:
   # 250m/256Mi, memory limit 1Gi kept). The 1000m limit comes from the tin chart
   # values.<env>.yaml; helm cannot delete it from here (null renders literally), so
@@ -42,6 +46,10 @@ reserver:
       reserver: buyqueue
 
 buyer:
+  # The cluster autoscaler must not evict these on a node scale-down (tin has no SIGTERM handler: an eviction
+  # mid-burst or mid-payment can lose a hold or a payment answer). Seen 2026-12-23 3:23 PM PST: reserver-6 evicted.
+  podAnnotations:
+    cluster-autoscaler.kubernetes.io/safe-to-evict: "false"
   appSettings:
     buyer:
       sleepBuffer: 1
