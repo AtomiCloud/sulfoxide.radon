@@ -65,6 +65,31 @@ spawner:
       jobCpu: '1'
       jobMemory: '1Gi'
 reserver:
+  # Reserver A/B arm 1 (owner OK needed for prod): CPU limit = whole node (requests unchanged:
+  # 250m/256Mi, memory limit 1Gi kept). The 1000m limit comes from the tin chart
+  # values.<env>.yaml; helm cannot delete it from here (null renders literally), so
+  # '4' = the whole 4-vCPU node = no throttling. Reservers were throttled mid-burst
+  # at 1 CPU. Soft spread one reserver per node (8 nodes, 7
+  # pods): no new node, never blocks scheduling. ROLLBACK: delete this block.
+  resources:
+    limits:
+      cpu: '4'
+  topologySpreadConstraints:
+    - maxSkew: 1
+      topologyKey: kubernetes.io/hostname
+      whenUnsatisfiable: ScheduleAnyway
+      labelSelector:
+        matchLabels:
+          app.kubernetes.io/name: tin-reserver
+  affinity:
+    podAntiAffinity:
+      preferredDuringSchedulingIgnoredDuringExecution:
+        - weight: 100
+          podAffinityTerm:
+            topologyKey: kubernetes.io/hostname
+            labelSelector:
+              matchLabels:
+                app.kubernetes.io/name: tin-reserver
   replicaCount: 0
   appSettings:
     enricher:
