@@ -23,6 +23,9 @@ api:
         Host: email-smtp.ap-southeast-1.amazonaws.com
         Port: 2587
         FromEmail: notify@notifications.bunnybooker.com
+        # FAIL CLOSED: only addresses in ATOMI_SMTP__TRANSACTIONAL__ALLOWEDRECIPIENTS (Infisical, pikachu) get mail;
+        # an empty list sends nothing. Needs the zinc release with the recipient allow-list.
+        RestrictRecipients: true
   # zinc reads the settings once at startup and the settings file is a subPath
   # mount, so bump these whenever a value changes to roll the pods
   podAnnotations:
