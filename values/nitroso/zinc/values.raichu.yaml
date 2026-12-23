@@ -13,11 +13,16 @@ api:
       # the final review = SHIP and the staging check PASS. Rollback: set false (holds stay finishable / releasable).
       PayByHand:
         Enabled: true
+      # KTMB wallet-empty email (zinc #163 + tin #62): the ONE account mailed (the owner's own account, by user
+      # id; zinc looks the address up at send time; no address in git). Needs zinc >= 1.115.0.
+      KtmbWalletAlert:
+        OwnerUserId: U2aB1BPzLpKX8kHTk2E05ebSX3NG
   # zinc reads the settings once at startup and the settings file is a subPath
   # mount, so bump this when the flag changes to roll the pods
   podAnnotations:
     atomi.cloud/wallet-pieces: 'on'
     atomi.cloud/pay-by-hand: 'on'
+    atomi.cloud/ktmb-wallet-alert: owner
   autoscaling:
     # Was 30 (chart default), then 10. The HPA sat pinned at 30 from
     # 2026-08-18 while running at ~14% CPU / ~25% memory of requests,
