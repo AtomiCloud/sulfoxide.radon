@@ -16,6 +16,16 @@ api:
       MinDepositAmount: 1.00
       MinDepositAmountCard: 5.00
       MinDepositAmountPayNow: 1.00
+    # STAGING mail: the cluster blocks egress to Lark SMTP (587/465 time out); SES on 2587 is open (as prod).
+    # Needs SES SMTP credentials in Infisical nitroso-zinc / pikachu (ATOMI_SMTP__TRANSACTIONAL__USERNAME/PASSWORD) first.
+    Smtp:
+      TRANSACTIONAL:
+        Host: email-smtp.ap-southeast-1.amazonaws.com
+        Port: 2587
+        FromEmail: notify@notifications.bunnybooker.com
+        # FAIL CLOSED: only addresses in ATOMI_SMTP__TRANSACTIONAL__ALLOWEDRECIPIENTS (Infisical, pikachu) get mail;
+        # an empty list sends nothing. Needs the zinc release with the recipient allow-list.
+        RestrictRecipients: true
   # zinc reads the settings once at startup and the settings file is a subPath
   # mount, so bump these whenever a value changes to roll the pods
   podAnnotations:
@@ -23,3 +33,4 @@ api:
     atomi.cloud/pay-by-hand: 'on'
     atomi.cloud/min-deposit: '1.00'
     atomi.cloud/min-deposit-methods: 'card-5.00-paynow-1.00'
+    atomi.cloud/smtp: 'ses-2587'
