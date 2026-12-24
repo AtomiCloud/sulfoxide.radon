@@ -1,3 +1,11 @@
+## [1.29.9](https://github.com/AtomiCloud/sulfoxide.radon/compare/v1.29.8...v1.29.9) (2026-12-24)
+
+
+### 🐛 Bug Fixes
+
+* pin pichu to alcohol carbon 1.45.8 (zinc 1.63.0) ([#219](https://github.com/AtomiCloud/sulfoxide.radon/issues/219)) ([9b966c3](https://github.com/AtomiCloud/sulfoxide.radon/commit/9b966c38896c60f0961a987e556fc04491f3a6fa))
+* **nitroso-zinc:** raichu hotfix pin for the free admin boost ([#218](https://github.com/AtomiCloud/sulfoxide.radon/issues/218)) ([379dd7b](https://github.com/AtomiCloud/sulfoxide.radon/commit/379dd7b4a513238269afd7503317d5da44091572))
+
 ## [1.29.8](https://github.com/AtomiCloud/sulfoxide.radon/compare/v1.29.7...v1.29.8) (2026-12-22)
 
 
