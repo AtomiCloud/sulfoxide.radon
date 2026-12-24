@@ -91,7 +91,7 @@ reserver:
     limits:
       cpu: '1'
       memory: 1Gi
-  replicaCount: 7 # RACE: like prod
+  replicaCount: 0 # RACE: 0 - the race runs 7 hand-made reserver pods (v1.61.0 code + RACE_MAX_CALLS=70 cap); restore 7 after the race
   appSettings:
     enricher:
       email: ernest@bunnybooker.com
