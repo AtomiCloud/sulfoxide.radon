@@ -91,7 +91,7 @@ reserver:
     limits:
       cpu: '1'
       memory: 1Gi
-  replicaCount: 7 # RACE: like prod
+  replicaCount: 3 # RACE: 3 x (50 parallel x 3 attempts) = ~450 calls per release, so both sides stay under the lead's 500-call cap per round (prod has 7)
   appSettings:
     enricher:
       email: ernest@bunnybooker.com
