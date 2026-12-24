@@ -1,3 +1,10 @@
+## [1.29.10](https://github.com/AtomiCloud/sulfoxide.radon/compare/v1.29.9...v1.29.10) (2026-12-24)
+
+
+### 🐛 Bug Fixes
+
+* pin pichu to alcohol carbon 1.45.9 (zinc 1.65.0) ([#221](https://github.com/AtomiCloud/sulfoxide.radon/issues/221)) ([a401af4](https://github.com/AtomiCloud/sulfoxide.radon/commit/a401af4bfa98856df7832feda7f7930ef6bbc56a))
+
 ## [1.29.9](https://github.com/AtomiCloud/sulfoxide.radon/compare/v1.29.8...v1.29.9) (2026-12-24)
 
 
