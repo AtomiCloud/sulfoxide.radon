@@ -5,8 +5,8 @@ let
     atomipkgs = (
       with atomi;
       {
-        helmlint = atomi.helmlint.override { helmPackage = infrautils; };
         inherit
+          helmlint
           infrautils
           atomiutils
           infralint
