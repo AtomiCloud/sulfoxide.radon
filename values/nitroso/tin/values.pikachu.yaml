@@ -9,7 +9,7 @@ enricher:
     enricher:
       email: ernest@bunnybooker.com
 poller:
-  replicaCount: 1 # RACE: on (polls with race1 from ktmb:pool:race)
+  replicaCount: 0 # RACE: OFF - it would poll ALL dates on the one shared session from prod's IPs; the race date is polled by ONE hand-made pollee Job
   appSettings:
     enricher:
       email: ernest@bunnybooker.com
