@@ -4,12 +4,12 @@
 # Password: Infisical ATOMI_ENRICHER__PASSWORD (shared race password). Buyer stays at 0.
 # ROLLBACK: revert this PR (back to ernest@ + everything paused).
 enricher:
-  replicaCount: 1 # RACE: on
+  replicaCount: 0 # PAUSED: race done; must be 0 while the shared session is parked (relogin test), else it logs in
   appSettings:
     enricher:
       email: ernest@bunnybooker.com
 poller:
-  replicaCount: 1 # RACE: on; makes pollee jobs ONLY for dates in nitroso.tin:count (demand {} = none; cdc 0)
+  replicaCount: 0 # PAUSED: race done
   appSettings:
     enricher:
       email: ernest@bunnybooker.com
