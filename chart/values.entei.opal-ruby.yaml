@@ -19,7 +19,7 @@ apps:
       chart: root-chart
       landscapes:
         pichu: ^1.52.0
-        pikachu: 1.61.0 # RACE: exactly prod's tin (a8160a); back to a range after the race
+        pikachu: ~1.64.0
         raichu: 1.61.0
     helium:
       repoURL: ghcr.io/atomicloud/nitroso.helium
