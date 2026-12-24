@@ -9,7 +9,7 @@ enricher:
     enricher:
       email: ernest@bunnybooker.com
 poller:
-  replicaCount: 0 # RACE: OFF - it would poll ALL dates on the one shared session from prod's IPs; the race date is polled by ONE hand-made pollee Job
+  replicaCount: 1 # RACE: on; makes pollee jobs ONLY for dates in nitroso.tin:count (demand {} = none; cdc 0)
   appSettings:
     enricher:
       email: ernest@bunnybooker.com
@@ -81,31 +81,16 @@ spawner:
       jobCpu: '1'
       jobMemory: '1Gi'
 reserver:
-  # Reserver A/B arm 1 (owner OK needed for prod): CPU limit = whole node (requests unchanged:
-  # 250m/256Mi, memory limit 1Gi kept). The 1000m limit comes from the tin chart
-  # values.<env>.yaml; helm cannot delete it from here (null renders literally), so
-  # '4' = the whole 4-vCPU node = no throttling. Reservers were throttled mid-burst
-  # at 1 CPU. Soft spread one reserver per node (8 nodes, 7
-  # pods): no new node, never blocks scheduling. ROLLBACK: delete this block.
+  # RACE side A = BunnyBooker prod as BEFORE 2026-12-23 3:05 PM PST (owner: compare to prev):
+  # same as prod's old reserver pods: CPU limit 1, memory 1Gi, requests 250m/256Mi, no spread.
+  # (The new whole-node CPU limit + spread = prod's new arm; ROLLBACK after the race: restore it.)
   resources:
+    requests:
+      cpu: 250m
+      memory: 256Mi
     limits:
-      cpu: '4'
-  topologySpreadConstraints:
-    - maxSkew: 1
-      topologyKey: kubernetes.io/hostname
-      whenUnsatisfiable: ScheduleAnyway
-      labelSelector:
-        matchLabels:
-          app.kubernetes.io/name: tin-reserver
-  affinity:
-    podAntiAffinity:
-      preferredDuringSchedulingIgnoredDuringExecution:
-        - weight: 100
-          podAffinityTerm:
-            topologyKey: kubernetes.io/hostname
-            labelSelector:
-              matchLabels:
-                app.kubernetes.io/name: tin-reserver
+      cpu: '1'
+      memory: 1Gi
   replicaCount: 7 # RACE: like prod
   appSettings:
     enricher:
