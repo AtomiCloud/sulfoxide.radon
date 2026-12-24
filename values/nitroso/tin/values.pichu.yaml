@@ -1,6 +1,25 @@
+# PAUSED 2026-12-23 (karlos): pichu tin shares staging's MAIN Redis keys (login-session, ktmb:pool, nitroso.tin:count)
+# with the KTMB session the staging + SnatcherSeal tests use. An enricher/loginer here would log in or log out that
+# shared session; cdc would write pichu demand into staging's key. Restore after the KTMB tests (revert this).
 poller:
   replicaCount: 0
   appSettings:
     poller:
       pollee:
         version: '1.19.0'
+enricher:
+  replicaCount: 0
+loginer:
+  replicaCount: 0
+cdc:
+  replicaCount: 0
+reserver:
+  replicaCount: 0
+buyer:
+  replicaCount: 0
+recoverer:
+  replicaCount: 0
+terminator:
+  replicaCount: 0
+withdrawer:
+  replicaCount: 0
