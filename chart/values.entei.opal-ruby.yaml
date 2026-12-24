@@ -11,8 +11,8 @@ apps:
       repoURL: ghcr.io/atomicloud/nitroso.zinc
       chart: root-chart
       landscapes:
-        pichu: ~1.116.0
-        pikachu: ~1.116.0
+        pichu: ~1.118.0
+        pikachu: ~1.118.0
         raichu: v0.0.0-145373-hotfix-free-admin-boost # HOTFIX free admin boost on top of 1.115.0 (owner !A507); rollback: 1.115.0
     tin:
       repoURL: ghcr.io/atomicloud/nitroso.tin
