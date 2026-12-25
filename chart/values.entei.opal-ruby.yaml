@@ -27,7 +27,7 @@ apps:
       landscapes:
         pichu: ^1.20.0
         pikachu: ~1.21.0
-        raichu: 1.21.1
+        raichu: v0.0.0-3fa320-release-recheck-open-dates # 1.21.1 + date recheck, off (recheck 0, pollerlists 0) (owner !A586); rollback: 1.21.1
   sulfone:
     zinc:
       repoURL: ghcr.io/atomicloud/sulfone.zinc
