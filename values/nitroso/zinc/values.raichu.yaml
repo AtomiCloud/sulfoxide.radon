@@ -17,12 +17,18 @@ api:
       # id; zinc looks the address up at send time; no address in git). Needs zinc >= 1.115.0.
       KtmbWalletAlert:
         OwnerUserId: U2aB1BPzLpKX8kHTk2E05ebSX3NG
+      # Stop selling, ON 2026-12-25 (owner: "switch it on NOW"): on dates KTMB has not opened, do not sell a train
+      # KTMB left out on at least 4 of the last 8 opened dates with the same weekday. Opened dates follow KTMB's list.
+      # Needs the not-running follow-up image. NotRunning AutoCancel/Email stay off. Rollback: Stop false.
+      WeekdaySales:
+        Stop: true
   # zinc reads the settings once at startup and the settings file is a subPath
   # mount, so bump this when the flag changes to roll the pods
   podAnnotations:
     atomi.cloud/wallet-pieces: 'on'
     atomi.cloud/pay-by-hand: 'on'
     atomi.cloud/ktmb-wallet-alert: owner
+    atomi.cloud/weekday-sales-stop: 'on'
   autoscaling:
     # Was 30 (chart default), then 10. The HPA sat pinned at 30 from
     # 2026-08-18 while running at ~14% CPU / ~25% memory of requests,
