@@ -6,6 +6,9 @@ scheduler:
   appSettings:
     app:
       populator:
+        # date recheck, list only (owner !A586, 24 Dec 2026): read up to 5 open dates with waiting bookings per run
+        # again on KTMB's public list; zinc NotRunning AutoCancel/Email stay off. Off again: 0.
+        recheck: 5
         # KTMB-announced releases: these travel dates are watched at full power
         # for 72h from `at`, even if KTMB search shows them before sales open.
         releases:
