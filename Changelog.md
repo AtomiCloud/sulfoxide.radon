@@ -1,3 +1,10 @@
+## [1.29.15](https://github.com/AtomiCloud/sulfoxide.radon/compare/v1.29.14...v1.29.15) (2026-12-28)
+
+
+### 🐛 Bug Fixes
+
+* pichu carbon v1.49.0 (zinc 1.69.0) ([#235](https://github.com/AtomiCloud/sulfoxide.radon/issues/235)) ([25f18c8](https://github.com/AtomiCloud/sulfoxide.radon/commit/25f18c8f916b734086d4a4525e08a89aaf8d3bdc))
+
 ## [1.29.14](https://github.com/AtomiCloud/sulfoxide.radon/compare/v1.29.13...v1.29.14) (2026-12-27)
 
 
