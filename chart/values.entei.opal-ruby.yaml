@@ -12,7 +12,7 @@ apps:
       chart: root-chart
       landscapes:
         pichu: ~1.118.0
-        pikachu: v0.0.0-62d106-feat-pause-buttons # staging test: zinc main v1.120.0 + pause switches (zinc#178); back: ~1.118.0
+        pikachu: v0.0.0-ddf596-release-pause-buttons-safety # 62d106 (pause switches test) + settings, sign-in and .NET updates; back: v0.0.0-62d106-feat-pause-buttons
         raichu: v0.0.0-4f5d0e-release-not-running-followup # 891b741 + follow-up fixes and stop selling, all switches off (owner !A586); rollback: v0.0.0-891b74-release-not-running
     tin:
       repoURL: ghcr.io/atomicloud/nitroso.tin
