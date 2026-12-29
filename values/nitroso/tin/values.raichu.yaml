@@ -8,6 +8,9 @@ poller:
         version: '1.19.0'
 enricher:
   replicaCount: 1
+  # first worker on the safety updates (1.61.0 + Go, Alpine and log updates); back: delete this image block
+  image:
+    tag: aa7554-release-safety-repairs
 reserver:
   # Reserver A/B arm 1 (owner OK needed for prod): CPU limit = whole node (requests unchanged:
   # 250m/256Mi, memory limit 1Gi kept). The 1000m limit comes from the tin chart
