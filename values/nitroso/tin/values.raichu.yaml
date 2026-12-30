@@ -1,5 +1,9 @@
+# All workers: 1.61.0 code + Go, Alpine and log updates (nitroso.tin 84, 85). Back: delete this block and every "image: *safety".
+x-safety: &safety
+  tag: aa7554-release-safety-repairs
 poller:
   replicaCount: 1
+  image: *safety
   appSettings:
     buffers:
       closing: 60
@@ -8,10 +12,9 @@ poller:
         version: '1.19.0'
 enricher:
   replicaCount: 1
-  # first worker on the safety updates (1.61.0 + Go, Alpine and log updates); back: delete this image block
-  image:
-    tag: aa7554-release-safety-repairs
+  image: *safety
 reserver:
+  image: *safety
   # Reserver A/B arm 1 (owner OK needed for prod): CPU limit = whole node (requests unchanged:
   # 250m/256Mi, memory limit 1Gi kept). The 1000m limit comes from the tin chart
   # values.<env>.yaml; helm cannot delete it from here (null renders literally), so
@@ -45,6 +48,7 @@ reserver:
       reserver: buyqueue
 
 buyer:
+  image: *safety
   appSettings:
     buyer:
       sleepBuffer: 1
@@ -56,3 +60,14 @@ buyer:
 # withdrawal off the gateway. Re-enable by deleting this block.
 withdrawer:
   enabled: false
+
+cdc:
+  image: *safety
+loginer:
+  image: *safety
+recoverer:
+  image: *safety
+terminator:
+  image: *safety
+ktmbcostbackfill:
+  image: *safety
