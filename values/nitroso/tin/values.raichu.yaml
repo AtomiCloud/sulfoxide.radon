@@ -48,6 +48,7 @@ reserver:
       reserver: buyqueue
 
 buyer:
+  replicaCount: 0 # paused
   image: *safety
   appSettings:
     buyer:
@@ -62,13 +63,16 @@ withdrawer:
   enabled: false
 
 cdc:
+  replicaCount: 0 # paused
   image: *safety
 loginer:
   replicaCount: 0 # paused
   image: *safety
 recoverer:
+  replicaCount: 0 # paused
   image: *safety
 terminator:
+  replicaCount: 0 # paused
   image: *safety
 ktmbcostbackfill:
   enabled: false # paused
