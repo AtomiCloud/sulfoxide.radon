@@ -67,7 +67,6 @@ loginer:
   replicaCount: 0 # paused
   image: *safety
 recoverer:
-  replicaCount: 0 # paused
   image: *safety
 terminator:
   image: *safety
