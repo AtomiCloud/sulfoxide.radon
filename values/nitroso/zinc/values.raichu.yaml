@@ -7,6 +7,10 @@ api:
   # Payment minimums: no override here, so prod keeps the zinc defaults
   # (MinDepositAmount 5.00; card and PayNow both inherit 5.00).
   appSettings:
+    # paused: every timed job waits 24 h after a start; pages, orders and webhooks work as always
+    BackgroundSync:
+      InitialDelayMinSeconds: 86400
+      InitialDelayMaxSeconds: 86400
     App:
       WalletPiecesEnabled: true
       # Pay by hand: ON in prod 2026-12-23 (owner: "Ship it and turn it on"), after zinc 1.114.0 + argon raichu 7607e11,
@@ -31,6 +35,7 @@ api:
   # zinc reads the settings once at startup and the settings file is a subPath
   # mount, so bump this when the flag changes to roll the pods
   podAnnotations:
+    atomi.cloud/timed-jobs: paused
     atomi.cloud/wallet-pieces: 'on'
     atomi.cloud/pay-by-hand: 'on'
     atomi.cloud/ktmb-wallet-alert: owner
