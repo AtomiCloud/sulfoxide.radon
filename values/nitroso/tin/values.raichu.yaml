@@ -40,7 +40,7 @@ reserver:
             labelSelector:
               matchLabels:
                 app.kubernetes.io/name: tin-reserver
-  replicaCount: 7
+  replicaCount: 0 # paused
   appSettings:
     buffers:
       closing: 60
