@@ -2,7 +2,7 @@
 x-safety: &safety
   tag: aa7554-release-safety-repairs
 poller:
-  replicaCount: 1
+  replicaCount: 0 # paused
   image: *safety
   appSettings:
     buffers:
@@ -11,7 +11,7 @@ poller:
       pollee:
         version: '1.19.0'
 enricher:
-  replicaCount: 1
+  replicaCount: 0 # paused
   image: *safety
 reserver:
   image: *safety
@@ -64,10 +64,12 @@ withdrawer:
 cdc:
   image: *safety
 loginer:
+  replicaCount: 0 # paused
   image: *safety
 recoverer:
   image: *safety
 terminator:
   image: *safety
 ktmbcostbackfill:
+  enabled: false # paused
   image: *safety
